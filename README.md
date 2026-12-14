@@ -1,34 +1,55 @@
 ### Hi, I'm Gökcan Kahraman 👋
 
-M.Sc. candidate in **Computational Science and Engineering** at Boğaziçi University, working at the intersection of **sports analytics**, **spatiotemporal & environmental modeling**, and **applied machine learning**[cite: 1].  
+M.Sc. candidate in **Computational Science and Engineering** at Boğaziçi University, working at the intersection of **sports analytics**, **spatiotemporal & environmental modeling**, and **applied machine learning**.  
 Open to **PhD opportunities** and **sports analytics / data science roles**.
 
-- ⚽ **Research Focus:** Spatiotemporal representations in sports, match outcome prediction, player fatigue & tracking analytics, and thermal/environmental impacts on athletic performance[cite: 1]
-- 📊 **Applied Data Science:** End-to-end ML pipelines, model validation, time-series forecasting, and reproducible analytics workflows[cite: 1, 2]
+- ⚽ **Research Focus:** Spatiotemporal representations in sports, match outcome prediction, player fatigue & tracking analytics, and thermal/environmental impacts on athletic performance
+- 📊 **Applied Data Science:** End-to-end ML pipelines, model validation, time-series forecasting, and reproducible analytics workflows
 - 🏆 **Selected Highlights:**
-  - **UNCW Data Cup — 1st Place** (Player/club similarity clustering, optimal XI generation & Monte Carlo match simulation)[cite: 1]
-  - **SkillCorner Analytics Cup 2.0** (*PosePress*: defensive fatigue & substitution-timing modeling from 2D tracking data)[cite: 1]
-  - **EGU General Assembly 2026** (*Heat Stress Impacts on Elite Tennis Performance: Evidence from the Australian Open*)[cite: 1]
-- 📫 **Connect:** [Email](mailto:gokcnkahramn@gmail.com) · [LinkedIn](https://linkedin.com/in/gokcan-kahraman) · [Medium](https://medium.com/@gokcnkahramn)[cite: 1]
+  - **UNCW Data Cup — 1st Place** (Player/club similarity clustering, optimal XI generation & Monte Carlo match simulation)
+  - **SkillCorner Analytics Cup 2.0** (*PosePress*: defensive fatigue & substitution-timing modeling from 2D tracking data)
+  - **EGU General Assembly 2026** (*Heat Stress Impacts on Elite Tennis Performance: Evidence from the Australian Open*)
+- 📫 **Connect:** [Email](mailto:gokcnkahramn@gmail.com) · [LinkedIn](https://linkedin.com/in/gokcan-kahraman) · [Medium](https://medium.com/@gokcnkahramn) · [ORCID](https://orcid.org/0009-0005-8418-1863)
 
 ---
 
-### 📌 Featured Work & Research
+### 🏆 Hackathons & Competitions
 
-- **[PosePress — Defensive Fatigue & Substitution Modeling](#)**  
-  Simulated body pose from 2D positional tracking data (A-League 2024/25) using a speed-adaptive hybrid approach (23.7 cm MPJPE) and derived a fatigue index validated against actual substitution timing[cite: 1].
-- **[Heat Stress Impacts on Elite Tennis Performance](#)**  
-  Integrated Australian Open match data with ERA5-Land climate reanalysis to compute WBGT thermal risk metrics and evaluate player performance shifts under extreme heat[cite: 1].
-- **[Football Heat Stress & Schedule Alignment Analysis](#)**  
-  Analyzed thermal stress (UTCI, PET, WBGT) across Mediterranean, MENA, and Northern European leagues using geospatial time-series data to identify high-risk fixture windows[cite: 1].
-- **[Sports Clustering, Optimal XI & Monte Carlo Simulation](#)**  
-  Built player/club similarity clusters, event-based optimal lineup optimization, and Monte Carlo match outcome simulations[cite: 1].
+- **[UNCW Data Cup (1st Place) — Clustering, Lineups & Simulation](https://github.com/gokcnkahramn/uncw-analysis)**  
+  Built player/club similarity clustering, event-based optimal XI selection, and Monte Carlo match outcome simulations.
+- **[SkillCorner Analytics Cup 2.0 — PosePress](https://github.com/gokcnkahramn/skillcorner-analytics-cup)**  
+  Simulated body pose from 2D positional tracking data (A-League 2024/25) using a speed-adaptive hybrid approach (23.7 cm MPJPE) and derived a fatigue index validated against actual substitution timing.
 
 ---
 
-### 🛠️ Technical Stack
+### 🔬 Research & Graduate Coursework
 
-- **Languages & Core:** Python, SQL, PL/SQL[cite: 1, 2]
-- **Data & Scientific Computing:** NumPy, pandas, SciPy, statsmodels, xarray, rasterio[cite: 1]
-- **ML & Validation:** Scikit-learn, WOE binning, bootstrap & meta-analysis inference, model risk validation[cite: 1, 2]
-- **Workflow & Visualization:** Apache Airflow, AWS, Git, Matplotlib[cite: 1, 2]
+- **[Heat Stress Impacts on Elite Tennis Performance (EGU26)](https://github.com/gokcnkahramn/tennis-project)**  
+  Integrated Australian Open match data with ERA5-Land climate reanalysis to compute WBGT thermal risk metrics and evaluate player performance shifts under extreme heat.
+- **[Football Heat Stress & Schedule Alignment Analysis (CSE 592)](https://github.com/gokcnkahramn/cse-592-project)**  
+  Evaluated thermal stress (UTCI, PET, WBGT) across Mediterranean, MENA, and Northern European leagues using geospatial time-series data to identify high-risk fixture windows.
+- **[Bayesian Football Match Outcome Prediction (CSE 552)](https://github.com/gokcnkahramn/cse-552-project)**  
+  Modeled first-30-minute event features (xG, xT, VAEP, spatial/temporal dynamics, Elo priors) with a Bayesian hierarchical ordinal logistic framework for calibrated match probabilities.
+
+---
+
+### 🛠️ Personal Projects
+
+- **[What If Rugby Edition](https://github.com/gokcnkahramn/what-if-rugby-edition)**  
+  Interactive match, tournament, season, draft, and Monte Carlo "what-if" rugby simulator built on real player pools, physiological fatigue/injury mechanics, and historical/live fixture pipelines.
+
+---
+
+### ✍️ Medium Articles & Code
+
+- **[SPFL Fantasy Analytics](https://github.com/gokcnkahramn/spfl-fantasy-project)** — Data-driven fantasy and performance analysis code accompanying Medium article.
+- **[Baseball Analytics (Medium #1)](https://github.com/gokcnkahramn/medium-1-baseball)** — Exploratory and statistical analysis code for baseball performance topics covered on Medium.
+
+---
+
+### ⚙️ Technical Stack
+
+- **Languages & Core:** Python, SQL, PL/SQL
+- **Data & Scientific Computing:** NumPy, pandas, SciPy, statsmodels, xarray, rasterio
+- **ML & Validation:** Scikit-learn, WOE binning, bootstrap & meta-analysis inference, model risk validation
+- **Workflow, Cloud & Visualization:** Apache Airflow, AWS, Git, Matplotlib
