@@ -59,5 +59,5 @@ Open to **PhD opportunities** and **sports analytics / data science roles**.
 ### 📜 Certifications & Credentials
 
 - **Sports Analytics:** University of Michigan ([Performance Analytics](https://coursera.org/share/fde5eed65889712f1a1c423c4379b4b5)) · StatsBomb ([Modern Scouting](https://courses.statsbomb.com/certificates/zebmku9c77), [Intro to Football Analytics](https://courses.statsbomb.com/certificates/z1t7hnb17f)) · PFSA ([Opposition Analysis](https://turkiye-pfsa.talentlms.com/user/certification/sig:7lMuDLdsQDZq7RQO3R7Pjw.bFFkbERnYnJNWkE3WVEwQ0xBQ2tCQT09), [Intro to Scouting](https://turkiye-pfsa.talentlms.com/user/certification/sig:YhpVJC37yrOq--vG1BL93Q.bVo5S3hlSkJOTGJDbG9QVHZId293dz09))
-- **Coaching & Talent ID:** Turkish Football Federation ([Grassroots Volunteer Leadership Certificate](https://github.com/gokcnkahramn/certificates/blob/main/tff-grassroots-certificate.pdf)) · English for Football
+- **Coaching & Talent ID:** Turkish Football Federation · English for Football
 - **Language:** IELTS Academic 7.0 (`TRF: 26TR524497KAHG002A` · Valid: Dec 2026 – Dec 2028)
